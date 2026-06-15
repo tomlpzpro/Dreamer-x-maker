@@ -18,7 +18,7 @@ gem "jbuilder"
 
 gem "cloudinary"
 
-gem "ruby_llm", "~> 1.15.0"
+gem "ruby_llm", "~> 1.16.0"
 
 # Use Active Model has_secure_password [https://guides.rubyonrails.org/active_model_basics.html#securepassword]
 # gem "bcrypt", "~> 3.1.7"
